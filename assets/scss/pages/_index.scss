@@ -1,0 +1,55 @@
+.banner{
+  background-image: url("/assets/images/index-bg/index-hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.category-tool{
+  background: url("/assets/images/index-bg/index-tool-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+.popular-tool{
+  background: linear-gradient(#100C24, #110D2580),
+  url("/assets/images/index-bg/landing-highlight-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.card{
+  backdrop-filter: blur(24px);
+}
+
+.accordion-item{
+  background-color: transparent;
+  backdrop-filter: blur(12px);
+
+}
+.accordion-item:has(.accordion-button:not(.collapsed)){
+  background-color: rgba($color: $white, $alpha: 0.08);
+}
+
+.accordion-button{
+  background-color: rgba($color: $white, $alpha: 0.08);
+}
+
+.accordion-button:not(.collapsed){
+  background-color: rgba($color: $white, $alpha: 0.12);
+  box-shadow: none;
+}
+
+
+.accordion-button:focus{
+  box-shadow: none;
+}
+
+.accordion-button::after{
+  filter: brightness(0) invert(1);
+}
